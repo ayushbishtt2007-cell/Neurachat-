@@ -1,0 +1,9 @@
+{"prompt": "What is Python and why is it popular in computer science education?", "category": "General Programming"}
+{"prompt": "Explain the difference between a process and a thread in operating systems.", "category": "Operating Systems"}
+{"prompt": "How does quicksort work, and what is its average-case time complexity?", "category": "Algorithms"}
+{"prompt": "Write a Python function to check whether an integer is a prime number.", "category": "Coding"}
+{"prompt": "What is a Foreign Key in SQL and why is it important?", "category": "Databases"}
+{"prompt": "What is Parameter-Efficient Fine-Tuning (PEFT) and how does LoRA work?", "category": "Machine Learning"}
+{"prompt": "Explain the difference between call by value and call by reference.", "category": "Core Concepts"}
+{"prompt": "What is the role of an activation function in artificial neural networks?", "category": "Deep Learning"}
+

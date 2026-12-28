@@ -1,0 +1,48 @@
+# Version control & docs caches
+.git
+.github
+.gitignore
+
+# Secrets & local runtime state (never bake secrets or local user DBs into image)
+.env
+.env.*
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+data/payments/.hmac_secret
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+
+# Python & Node build caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# Local large weights & user uploads / outputs
+models/base/*
+!models/base/.gitkeep
+models/fine_tuned/*
+!models/fine_tuned/.gitkeep
+outputs/checkpoints/*
+!outputs/checkpoints/.gitkeep
+outputs/logs/*
+!outputs/logs/.gitkeep
+outputs/evaluations/*
+!outputs/evaluations/.gitkeep
+outputs/generated_docs/*
+outputs/generated_images/*
+outputs/analysis_charts/*
+outputs/analysis_datasets/*
+outputs/sandbox_artifacts/*
+data/documents/*
+data/uploads/*
+data/vector_store/*
+*.log

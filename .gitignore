@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & Secrets (never commit real secrets or HMAC keys)
+.env
+.env.*
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+data/payments/.hmac_secret
+
+# Large Model weights & training artifacts
+models/base/*
+!models/base/.gitkeep
+models/fine_tuned/*
+!models/fine_tuned/.gitkeep
+outputs/checkpoints/*
+!outputs/checkpoints/.gitkeep
+outputs/logs/*
+!outputs/logs/.gitkeep
+outputs/evaluations/*
+!outputs/evaluations/.gitkeep
+outputs/generated_docs/*
+outputs/generated_images/*
+outputs/analysis_charts/*
+outputs/analysis_datasets/*
+outputs/sandbox_artifacts/*
+
+# Local databases, user uploads, and vector stores
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+backend/app/database/*.db
+data/documents/*
+data/uploads/*
+data/vector_store/*
+!data/datasets/.gitkeep
+!data/evaluation/.gitkeep
+instance/
+
+# Logs & temp files
+*.log
+*.tmp
+
+# Node & Frontend build artifacts
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.tsbuildinfo
+*.local
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

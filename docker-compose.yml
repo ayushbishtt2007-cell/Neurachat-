@@ -1,0 +1,24 @@
+services:
+  neurachat:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: neurachat-ai
+    ports:
+      - "8080:8080"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - PYTHONUNBUFFERED=1
+      - HOST=0.0.0.0
+      - PORT=8080
+      - DEBUG=False
+      - ALLOW_DEMO_LOGIN=false
+    volumes:
+      # Persist local models, datasets/QR config, generated outputs, and SQLite DB
+      - ./models:/app/models
+      - ./data:/app/data
+      - ./outputs:/app/outputs
+      - ./backend/app/database:/app/backend/app/database
+    restart: unless-stopped
