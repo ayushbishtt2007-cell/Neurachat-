@@ -9,6 +9,13 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <script>
+      if (
+        window.location.protocol === 'file:' &&
+        !window.location.pathname.toLowerCase().includes('/dist/') &&
+        !window.location.pathname.toLowerCase().includes('/docs/')
+      ) {
+        window.location.replace('./docs/index.html');
+      }
       (function() {
         const theme = localStorage.getItem('neurachat_theme') || 'dark';
         document.documentElement.className = theme;

@@ -54,7 +54,11 @@ import {
   SecurityAuditLogItem
 } from '../types';
 
-const BACKEND_ORIGIN = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/+$/, '');
+const DEFAULT_ORIGIN =
+  typeof window !== 'undefined' && window.location.protocol === 'file:'
+    ? 'http://127.0.0.1:8080'
+    : '';
+const BACKEND_ORIGIN = (import.meta.env.VITE_API_BASE_URL || DEFAULT_ORIGIN).replace(/\/+$/, '');
 const API_BASE = `${BACKEND_ORIGIN}/api`;
 
 export function resolveApiUrl(path: string): string {
